@@ -1,0 +1,4 @@
+.env
+.spotify*
+__pycache__
+library_cache.json
